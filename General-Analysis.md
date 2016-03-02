@@ -8,10 +8,17 @@ Scroll vertical it's a way to play a game that is based on a movement generally 
 Shoot'em up games are games where many NPCs appear and you have to kill them by shooting them and 
 
 ##Similar Games
+* Thunder assault
+* Raiden X
+* Castle Shikigami 2
+* 
 
 
 ##Market Positioning
 
-Technical profile: hardware used (spu, memory), original resolution, fps, etc.
+##Technical profile: 
+   ###hardware used (spu, memory), 
+   ### original resolution, 
+   ### fps, etc.
 
-­ History of the game: Original creators, versions, date of release, hardware, etc.
+­##History of the game: Original creators, versions, date of release, hardware, etc.
