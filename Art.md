@@ -33,6 +33,8 @@ Sixth stage boss //
 Seventh stage boss //
 ![Seventh Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss7.gif)
 
+### 
+
 ### Items
 Special speed up item //
 ![Bonus speed up](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/b-speed.gif)  ![Speed up](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/outzone_msg_speedup.gif)
@@ -57,5 +59,6 @@ Special super burner item //
 Special super ball item //
 ![Special superball](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/b-superball.gif)  ![Super ball](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/outzone_msg_superball.gif)
 // Super ball will give you the weapon Super Ball. The weapon that destroys every single enemy.
+
 
 ##  Level art
