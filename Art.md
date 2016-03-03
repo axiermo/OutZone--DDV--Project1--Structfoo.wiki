@@ -13,6 +13,7 @@ ____
 ### Final Bosses
 First stage boss.
 ![First Boss](https://raw.githubusercontent.com/axiermo/OutZone--DDV--Project1--Structfoo/master/Images%20%26%20sprites/Boss1.gif)
+
 Second stage boss.
 ![Second Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss2.gif)
 
