@@ -67,5 +67,8 @@ Pipiru the potatoid //
 
 ![Pipiru image](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/pipiru%20image.gif)
 
-Squadron Flying Shark
+Squadron Flying Shark //
+![Flying shark](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Flying%20shark.gif)
+
+![Flying shark squadron](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/flying%20shark%20squadron.gif)
 ##  Level art
