@@ -1,6 +1,9 @@
 ###  Mood analysis
-____
+The game Out Zone developed by Toaplan is a magnificent example of a Sci-Fi game. No one like Toaplan recreated this science-fiction ambientation so good that would make the game so addictive.
 
+Out Zone is a game ambiented in the 21st century, where humanity is constantly battling against the aliens that come from space. So they sends a super soldier to try defeat the aliens. The game starts taking place in the space, a planet where the aliens have their base. The starship lands in a place outside the big fortress of the aliens. The outside look of the planet is very similar to the Earth. We see simple dirt that has nothing special or different colour from brown and also green grass. However, what differs from the Earth is the big technological structures which are in the map that look very advanced in technology with all the cables and strange structures. 
+
+Taking a look inside the alien fortress is all like a gigantic maze with a lot of different passages. There are so many factors that make this fortress look perfectly as an alien fortress. For example, the huge different vehicles, the structures that look very metallic, the paths that have a precipice and lava at the bottom and of course the huge amount of turrets enemi
 ###  Sprites
 
 ###  Level art
