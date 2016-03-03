@@ -28,7 +28,7 @@ Fifth stage boss.
 ![Fifth Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss5.gif)
 
 Sixth stage boss.
-![Sixth Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss6.gifhttps://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss6.gif)
+![Sixth Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss6.gif)
 
 Seventh stage boss.
 ![Seventh Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss7.gif)
