@@ -17,4 +17,7 @@ First stage boss.
 Second stage boss.
 ![Second Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss2.gif)
 
+
+Third stage boss.
+![Third Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss3.gif)
 ##  Level art
