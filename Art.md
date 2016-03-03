@@ -36,6 +36,15 @@ Seventh stage boss //
 ### Items
 Changing between the main weapons // 
 ![weapon box](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Weapon%20box%20change.gif)  ![change weapon](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/change%20weapon.gif)
+// Break the box and then take the "c" object.
+
+Taking energy //
+![energy box](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/energy%20box.gif)  ![energy](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/energy.gif)
+// Break the box and take the "e" object.
+
+Powering up your weapon //
+![commander](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/commander.gif)  ![power up](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/powerup.gif)
+// Kill the commanders drop the "p" object.
 
 ### Special Items
 Special speed up item //
