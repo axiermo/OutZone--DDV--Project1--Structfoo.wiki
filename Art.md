@@ -7,6 +7,6 @@ Taking a look inside the alien fortress is all like a gigantic maze with a lot o
 
 ____
 ###  Sprites
-
+![First Boss](https://raw.githubusercontent.com/axiermo/OutZone--DDV--Project1--Structfoo/master/Images%20%26%20sprites/Boss1.gif)
 
 ###  Level art
