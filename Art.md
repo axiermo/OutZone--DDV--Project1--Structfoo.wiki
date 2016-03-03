@@ -60,5 +60,12 @@ Special super ball item //
 ![Special superball](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/b-superball.gif)  ![Super ball](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/outzone_msg_superball.gif)
 // Super ball will give you the weapon Super Ball. The weapon that destroys every single enemy.
 
+### Easter eggs
 
+Pipiru the potatoid // 
+![Pipiru the potatoid](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/pipiru.gif)
+
+![Pipiru image](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/pipiru%20image.gif)
+
+Squadron Flying Shark
 ##  Level art
