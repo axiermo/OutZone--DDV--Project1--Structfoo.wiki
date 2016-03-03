@@ -14,25 +14,27 @@ ____
 First stage boss //
 ![First Boss](https://raw.githubusercontent.com/axiermo/OutZone--DDV--Project1--Structfoo/master/Images%20%26%20sprites/Boss1.gif)
 
-Second stage boss.
+Second stage boss //
 ![Second Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss2.gif)
 
 
-Third stage boss.
+Third stage boss //
 ![Third Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss3.gif)
 
-Fourth stage boss.
+Fourth stage boss //
 ![Fourth boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss4.gif)
 
-Fifth stage boss.
+Fifth stage boss //
 ![Fifth Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss5.gif)
 
-Sixth stage boss.
+Sixth stage boss //
 ![Sixth Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss6.gif)
 
-Seventh stage boss.
+Seventh stage boss //
 ![Seventh Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss7.gif)
 
 ### Items
+Bonus speed item //
+![Bonus speed up](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/b-speed.gif)![Speed up](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/outzone_msg_speedup.gif)
 
 ##  Level art
