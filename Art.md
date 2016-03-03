@@ -36,20 +36,26 @@ Seventh stage boss //
 ### Items
 Special speed item //
 ![Bonus speed up](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/b-speed.gif)  ![Speed up](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/outzone_msg_speedup.gif)
+This item will allow you to go faster through the level map.
 
 Special shield item //
 ![Bonus shield](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/b-shield.gif)  ![Shield](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/outzone_msg_shield.gif)
+The shield protects you for one hit.
 
 Special energy extend item //
 ![Bonus energy extend](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/b-energy.gif)  ![Energy extend](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/outzone_msg_energyextend.gif)
+The energy extend will increase the maximum quantity of energy that you have.
 
 Special one life up item //
 ![Bonus one up](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/b-oneup.gif)  ![One up](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/t-oneup.gif)
+One up will give you an additional life.
 
 Special super burner item //
 ![Special superburner](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/b-burner.gif)  ![Super burner](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/outzone_msg_superburner.gif)
+Super burner will give you the weapon Super Burner. A massive flamethrower.
 
 Special super ball item //
 ![Special superball](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/b-superball.gif)  ![Super ball](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/outzone_msg_superball.gif)
+Super ball will give you the weapon Super Ball. The weapon that destroys every single enemy.
 
 ##  Level art
