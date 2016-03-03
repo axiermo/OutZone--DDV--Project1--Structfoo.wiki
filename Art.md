@@ -71,4 +71,14 @@ Squadron Flying Shark //
 ![Flying shark](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Flying%20shark.gif)
 
 ![Flying shark squadron](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/flying%20shark%20squadron.gif)
+
+Zero wing //
+![zero wing](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/zero%20wing.gif)
+
+![Zero wing image](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/zerowing%20image.gif)
+
+Truxton //
+![Truxton](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/truxton.gif)
+
+![Truxton image](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/truxton%20image.gif)
 ##  Level art
