@@ -33,9 +33,11 @@ Sixth stage boss //
 Seventh stage boss //
 ![Seventh Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss7.gif)
 
-### 
-
 ### Items
+Changing between the main weapons // 
+![weapon box](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Weapon%20box%20change.gif)  ![change weapon](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/change%20weapon.gif)
+
+### Special Items
 Special speed up item //
 ![Bonus speed up](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/b-speed.gif)  ![Speed up](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/outzone_msg_speedup.gif)
 // Speed up will allow you to go faster through the level map.
