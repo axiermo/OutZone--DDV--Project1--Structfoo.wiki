@@ -46,6 +46,12 @@ Powering up your weapon //
 ![commander](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/commander.gif)  ![power up](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/powerup.gif)
 // Kill the commanders drop the "p" object.
 
+The commanders can also drop you a bomb //
+![bomb](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/bomb.gif)
+
+If you have your weapon already powered up and have the maximum amount of bombs the commanders will give you extra points //
+![5000 points](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/bonus_5000.gif)
+
 ### Special Items
 Special speed up item //
 ![Bonus speed up](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/b-speed.gif)  ![Speed up](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/outzone_msg_speedup.gif)
