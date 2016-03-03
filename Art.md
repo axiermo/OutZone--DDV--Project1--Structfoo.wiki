@@ -1,6 +1,6 @@
-## Mood analysis
+###  Mood analysis
 ____
 
-## Sprites
+###  Sprites
 
-## Level art
+###  Level art
