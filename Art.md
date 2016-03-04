@@ -108,6 +108,11 @@ The first level is when the super soldier lands on the alien planet from the sta
 
 The second stage is already set inside the enemy fortress. We could say that this stage is the militia force that stands outside the buildings. We can see in the map some little buildings that look like the typical militar buildings of a camp base in a war.
 
-First stage                                                      Level 2
+First stage
 
-// ![Level 1](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/level1.gif)//         // ![Level 2](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/level2.gif)//
+![Level 1](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/level1.gif)      
+
+Second stage
+
+![Level 2](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/level2.gif)
+____
