@@ -1,12 +1,19 @@
 ## Level 1:
 
-* Difficulty:
+* Difficulty: Moderate
 
 * Enemies:
+** White Rugby shooters x80
+** Blue Rugby shooters 
+** Red Rugby commander x
+** Static Turrets
+** Moving Turrets
+** Canon
 
 * Items:
 
 * Special Features:
+** Pipiru
 
 
 ## Level 2:
