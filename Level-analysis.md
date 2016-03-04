@@ -2,13 +2,13 @@
 
 * Difficulty: Moderate
 
-* Enemies:
-** White Rugby shooters x80
-** Blue Rugby shooters 
-** Red Rugby commander x
-** Static Turrets
-** Moving Turrets
-** Canon
+   * Enemies:
+   * White Rugby shooters x80
+   * Blue Rugby shooters 
+   * Red Rugby commander x
+   * Static Turrets
+   * Moving Turrets
+   * Canon
 
 * Items:
 
