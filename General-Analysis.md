@@ -17,10 +17,11 @@ Now we will see a set of games that have common characteristics
 
 * Thunder assault
  it's very similar to Outzone but the main characters are spaceships instead of a human.
+
 ![](http://img4.androidgamesroom.com/images/azyxdq/16/892323532151_3.gif)
 
 * Raiden X
-As thunder assault has also a spaceship thematic, but this time the graphics are more cartoon than our game and thunder assault 
+As thunder assault has also a spaceship thematic, but this time the graphics are more cartoon than our game and thunder assault.
 ![](https://gameboots.files.wordpress.com/2010/11/raiden-x-vulcan.jpg)
 
 * Castle Shikigami 2
@@ -31,6 +32,7 @@ As thunder assault has also a spaceship thematic, but this time the graphics are
 ##Market Positioning
 
 By the time that Out Zone was released (1990) many other similar games were on the market, vertical scrolling shoot em ups like "Dogs of War"  or "Amnias", or run&gun games with an airplanes thematic  like "Air Supply", "Air Ace II" or the famous "1943 The Battle of Midway" made by Capcom on 1989 were the main compentence of Out Zone, so the reason why Outzone was one of the references between all the shoot'em up games is the convination of very dynamic mechanics convined with a good soundtrack and a simple but cool story behind the game.
+![1943: The Battle of Midway](http://www.hardcoregaming101.net/19XX/02%201943/1943%2019.png)
 
 
 ##Technical profile
