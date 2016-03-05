@@ -2,6 +2,7 @@
 
 ## Genre
 To explain the Outzone genre we have to introduce first some general genres that combined make the scroll vertical run and gun games that is Outzone's genre.
+![Out Zone gameplay ](http://g0.gstatic.com/android/market/com.alioth.OutZone/ss-480-4-0)
  
 Scroll vertical it's a way to play a game that is based on a movement of the scenario generally from the bottom to the top of a big map where you only see a portion of it and to get to the final part of the map you just move to the top of the screen until you get to it.
 
@@ -13,29 +14,28 @@ Outzone is a scroll vertical run and gun game,this type of games are very simila
 
 ##Similar Games
 Now we will see a set of games that have common characteristics
+
 * Thunder assault
-Thunder assault it's very similar to Outzone but the main characters are spaceships instead of a human.
+ it's very similar to Outzone but the main characters are spaceships instead of a human.
 ![](http://img4.androidgamesroom.com/images/azyxdq/16/892323532151_3.gif)
 
 * Raiden X
-As thunder assault Raiden x has also a spaceship thematic, but this time the graphics are more cartoon than our game and thunder assault 
+As thunder assault has also a spaceship thematic, but this time the graphics are more cartoon than our game and thunder assault 
 ![](https://gameboots.files.wordpress.com/2010/11/raiden-x-vulcan.jpg)
-* Castle Shikigami 2
-Castle shikigami 2 is a very crazy shoot'em up convined with anime-type characters with magic habilities that will make the player eyes crazy.
-![](http://www.the-nextlevel.com/media/ps2/shikigami2/shikigami22.jpg)
 
-* 
+* Castle Shikigami 2
+ is a very crazy shoot'em up convined with anime-type characters with magic habilities that will make the player eyes crazy.
+![](http://www.the-nextlevel.com/media/ps2/shikigami2/shikigami22.jpg)
 
 
 ##Market Positioning
 By the time that Outzone was released (1990) many other arcade games were on the market
 
 ##Technical profile: 
-   ###hardware used (spu, memory),
- Out zone was launched for arcade machines with, a Motorola 68000 CPU of 32bits (@ 10 MHz) and a Yamaha YM3812 sound chip also known as the Operator Type-L 2, a very famous sound chip since IBM started using it at 1985 in their PCs, in the arcade the sound was Amplified Mono which means that ther was only one sound channel.
+
+###hardware used (spu, memory)
+Out zone was launched for arcade machines with, a Motorola 68000 CPU of 32bits (@ 10 MHz) and a Yamaha YM3812 sound chip also known as the Operator Type-L 2, a very famous sound chip since IBM started using it at 1985 in their PCs, in the arcade the sound was Amplified Mono which means that ther was only one sound channel.
 Continuing with the screen display, Out zone used raster graphics which used a 240x320(vertical) bitmap filling each bit with a certain color corresponding to the original image color, those colors where in a 2048 palette.
-
-
 
  
    ### fps, etc.
