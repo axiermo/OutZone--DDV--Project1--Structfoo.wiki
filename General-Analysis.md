@@ -21,7 +21,7 @@ Thunder assault it's very similar to Outzone but the main characters are spacesh
 As thunder assault Raiden x has also a spaceship thematic, but this time the graphics are more cartoon than our game and thunder assault 
 ![](https://gameboots.files.wordpress.com/2010/11/raiden-x-vulcan.jpg)
 * Castle Shikigami 2
-Castle shikigami 2 is a very crazy shoot'em up 
+Castle shikigami 2 is a very crazy shoot'em up convined with anime-type characters with magic habilities that will make the player eyes crazy.
 ![](http://www.the-nextlevel.com/media/ps2/shikigami2/shikigami22.jpg)
 
 * 
