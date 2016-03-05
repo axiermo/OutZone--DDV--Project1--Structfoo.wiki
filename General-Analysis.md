@@ -31,8 +31,9 @@ As thunder assault has also a spaceship thematic, but this time the graphics are
 
 ##Market Positioning
 
-By the time that Out Zone was released (1990) many other similar games were on the market, vertical scrolling shoot em ups like "Dogs of War"  or "Amnias", or run&gun games with an airplanes thematic  like "Air Supply", "Air Ace II" or the famous "1943 The Battle of Midway" made by Capcom on 1989 were the main compentence of Out Zone, so the reason why Outzone was one of the references between all the shoot'em up games is the convination of very dynamic mechanics convined with a good soundtrack and a simple but cool story behind the game.
+By the time that Out Zone was released (1990) many other similar games were on the market, vertical scrolling shoot em ups like "Dogs of War"  or "Amnias", or run&gun games with an airplanes thematic  like "Air Supply", "Air Ace II" or the famous "1943 The Battle of Midway" made by Capcom on 1989 were the main compentence of Out Zone, so the reason why Outzone was one of the references between all the shoot'em up games is the convination of very dynamic mechanics convined with a good soundtrack and a simple but cool story behind the game, that wasn't realted with the USA army and fighting the bad guys.
 ![1943: The Battle of Midway](http://www.hardcoregaming101.net/19XX/02%201943/1943%2019.png)
+
 
 
 ##Technical profile
