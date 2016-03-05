@@ -18,7 +18,7 @@ Thunder assault it's very similar to Outzone but the main characters are spacesh
 ![](http://img4.androidgamesroom.com/images/azyxdq/16/892323532151_3.gif)
 
 * Raiden X
-As thunder assault Raiden x has also a spaceship thematic, but this time the graphics are more cartoon than our game and thunder assault
+As thunder assault Raiden x has also a spaceship thematic, but this time the graphics are more cartoon than our game and thunder assault 
 ![](https://gameboots.files.wordpress.com/2010/11/raiden-x-vulcan.jpg)
 * Castle Shikigami 2
 Castle shikigami 2 is a very crazy shoot'em up 
@@ -28,10 +28,20 @@ Castle shikigami 2 is a very crazy shoot'em up
 
 
 ##Market Positioning
+By the time that Outzone was released (1990) many other arcade games were on the market
 
 ##Technical profile: 
-   ###hardware used (spu, memory), 
-   ### original resolution, 
+   ###hardware used (spu, memory),
+ Out zone was launched for arcade machines with, a Motorola 68000 CPU of 32bits (@ 10 MHz) and a Yamaha YM3812 sound chip also known as the Operator Type-L 2, a very famous sound chip since IBM started using it at 1985 in their PCs, in the arcade the sound was Amplified Mono which means that ther was only one sound channel.
+Continuing with the screen display, Out zone used raster graphics which used a 240x320(vertical) bitmap filling each bit with a certain color corresponding to the original image color, those colors where in a 2048 palette.
+
+
+
+ 
    ### fps, etc.
 
-­##History of the game: Original creators, versions, date of release, hardware, etc.
+­##History of the game: 
+Out Zone was created by Toaplan a company that had been publishing games since 1984 and they published the game with Romstar, one of the most known names of the game was Tatsuya Uemura, the composer of the music of the game, on of the best things of it because manage the players emotions as a puppet to make them feel more or less stressed.
+The game was released worldwide in the august of 1990 and 2 years later a sequel of the game came in, tis name was Fixeight.
+
+Out zone arcade machines consist on: 2 joystics that have 8 different directions and 4 buttons, to share between two players if they choose the multiplayer mode, a vertical monitor of standard resolution in color.
