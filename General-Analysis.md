@@ -29,18 +29,21 @@ As thunder assault has also a spaceship thematic, but this time the graphics are
 
 
 ##Market Positioning
-By the time that Outzone was released (1990) many other arcade games were on the market
 
-##Technical profile: 
+By the time that Out Zone was released (1990) many other similar games were on the market, vertical scrolling shoot em ups like "Dogs of War"  or "Amnias", or run&gun games with an airplanes thematic  like "Air Supply", "Air Ace II" or the famous "1943 The Battle of Midway" made by Capcom on 1989 were the main compentence of Out Zone, so the reason why Outzone was one of the references between all the shoot'em up games is the convination of very dynamic mechanics convined with a good soundtrack and a simple but cool story behind the game.
 
-###hardware used (spu, memory)
+
+##Technical profile
+
+
 Out zone was launched for arcade machines with, a Motorola 68000 CPU of 32bits (@ 10 MHz) and a Yamaha YM3812 sound chip also known as the Operator Type-L 2, a very famous sound chip since IBM started using it at 1985 in their PCs, in the arcade the sound was Amplified Mono which means that ther was only one sound channel.
 Continuing with the screen display, Out zone used raster graphics which used a 240x320(vertical) bitmap filling each bit with a certain color corresponding to the original image color, those colors where in a 2048 palette.
 
  
    ### fps, etc.
 
-­##History of the game: 
+­##History of the game
+
 Out Zone was created by Toaplan a company that had been publishing games since 1984 and they published the game with Romstar, one of the most known names of the game was Tatsuya Uemura, the composer of the music of the game, on of the best things of it because manage the players emotions as a puppet to make them feel more or less stressed.
 The game was released worldwide in the august of 1990 and 2 years later a sequel of the game came in, tis name was Fixeight.
 
