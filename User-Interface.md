@@ -1,7 +1,8 @@
 <p align="justify">
 The UI of the game starts with a copyright notification, and suddenly a screen with the main character at the background appears, on the top of it we can see the future Player 1 and Player 2 scoring and the Top Score of the game in the middle of the top, in the middle of the  screen a message appears asking the player to press "start button" to start playing the game and in the bottom of the screen we can see how many credits we have, then a cinematic that introduces the story of the game (just in the japanese version) starts.
-![Notification Screen](http://prntscr.com/ac386z)
-![Beggining screen](http://prntscr.com/ac38tp)
+
+![Notification Screen](http://prntscr.com/ac386z.png)
+![Beggining screen](http://prntscr.com/ac38tp.png)
 <p align="justify">
 The UI while playing Out Zone is quite simple. The screen is divided in three different parts (or columns). 
 <p align="justify">
