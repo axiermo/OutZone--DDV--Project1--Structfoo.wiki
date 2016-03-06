@@ -2,9 +2,9 @@
 
 * Difficulty: Moderate
 * Enemies:
- * White Rugby shooters x77~80
- * Blue Rugby shooters x29
- * Red Rugby commander x6
+ * White alien shooters x77~80
+ * Blue alien shooters x29
+ * Red alien commander x6
  * Static Turrets x2
  * Moving Turrets x18
  * Canon x2
@@ -28,9 +28,9 @@
 * Difficulty:
 
 * Enemies:
- * White Rugby shooters x21
- * Red Rugby Commander x6
- * Green Rugby shooter x51
+ * White alien shooters x21
+ * Red alien Commander x6
+ * Green alien shooter x51
  * Mobile Suit x5
  * Heavy Suit x12
  * Moving turret x6
@@ -84,4 +84,4 @@
 
 * Special Features:
 
-[Go back to home page](Welcome Page)
+[Go back to home page](Home)
