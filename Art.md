@@ -13,31 +13,31 @@ ____
 ____
 ### Final Bosses
 <p align="center">
-First stage boss 
+**First stage boss**
 <p align="center">
 ![First Boss](https://raw.githubusercontent.com/axiermo/OutZone--DDV--Project1--Structfoo/master/Images%20%26%20sprites/Boss1.gif)
 <p align="center">
-Second stage boss 
+**Second stage boss**
 <p align="center">
 ![Second Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss2.gif)
 <p align="center">
-Third stage boss 
+**Third stage boss** 
 <p align="center">
 ![Third Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss3.gif)
 <p align="center">
-Fourth stage boss 
+**Fourth stage boss** 
 <p align="center">
 ![Fourth boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss4.gif)
 <p align="center">
-Fifth stage boss 
+**Fifth stage boss** 
 <p align="center">
 ![Fifth Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss5.gif)
 <p align="center">
-Sixth stage boss 
+**Sixth stage boss** 
 <p align="center">
 ![Sixth Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss6.gif)
 <p align="center">
-Seventh stage boss 
+**Seventh stage boss** 
 <p align="center">
 ![Seventh Boss](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Boss7.gif)
 
