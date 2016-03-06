@@ -1,8 +1,32 @@
-Welcome to the OutZone--DDV--Project1--Structfoo wiki!
+# Outzone
 
-History
+![](http://m.img.brothersoft.com/iphone/104/524304104_screen0480x320.png)
+## Team Members
 
-Year 2097 A.D.
+[Asier Arellano Moreno](https://github.com/axiermo) : Team Manager 
 
-Finally, humanity unable to cope with constant attacks on earth.
-The United Nations (UN) as last resort hired the strongest cyborg soldier to fight the legendary battalion from space.
+[Pau Bonet Vall-llebrera](https://github.com/BooLAW) : Coder
+
+[Jan Fuentes Hernandez](https://github.com/JanFuentes) : Artist 
+
+[Daniel García Ortega](https://github.com/viriato22) : Coder
+
+[Marc de Pedro Gràcia](https://github.com/marcdp1997) : QA
+## Index
+
+* [General Analysis](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/General-Analysis)
+
+* [Sinopsis](Sinopsis)
+
+* [Level Analysis](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/Level-analysis)
+
+* [Gameplay](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/Gameplay)
+
+* [Enemies](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/Enemies)
+
+
+
+
+
+
+e.
