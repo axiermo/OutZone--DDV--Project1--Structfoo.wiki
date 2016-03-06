@@ -64,3 +64,5 @@ Out Zone arcade machines consisted on:
 * 2 joystics, each had 8 different directions and 4 buttons. It included two, because was the limit of persons playing at the same time.
 * A vertical monitor of standard resolution in color.
 * The Out Zone circuit board in where the game was included.
+
+[Go back to home page](Home)
