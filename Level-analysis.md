@@ -70,4 +70,4 @@
 
 * Special Features:
 
-[Go back to home page](Home)
+[Go back to home page](Welcome Page)
