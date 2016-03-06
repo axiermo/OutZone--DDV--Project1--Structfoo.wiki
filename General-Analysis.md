@@ -11,7 +11,7 @@ Vertical-scrolling is a videogame genre   based on a movement of the scenario, g
 Shoot'em up games are games where you control a character whose main purpouse is to kill every NPC that attacks him in order to survive and keep going to the next challenge that the game has to offer to you. 
 A variant of shoot'em up is run & gun. In this genre the evading action is a crucial part  of the game in order to win. So, in this genre the running takes more importance than the firing guns itself, in contrast to shoot'em up where the shooting is way more important.
 <p align="justify">
-Outzone is a vertical-scrolling run & gun game.This type of games are very similar to shoot'em up but they are more focused in evading the shots of the enemy than on killing the NPCs and the movement it's set . To sum it up, you can win the game just killing a few enemies and the bosses, as you can just run towards the level boss while evading the enemies that you can.
+Outzone is a vertical-scrolling run & gun game.This type of games are very similar to shoot'em up but they are more focused in evading the shots of the [enemy](enemies) than on killing the NPCs and the movement it's set . To sum it up, you can win the game just killing a few [enemies](enemies) and the bosses, as you can just run towards the level boss while evading the [enemies](enemies) that you can.
 
 
 
