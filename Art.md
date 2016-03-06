@@ -128,4 +128,4 @@ The second stage is already set inside the enemy fortress. We could say that thi
 ![Level 2](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/level2.gif)
 ____
 
-[Go back to home page](Home)
+[Go back to home page](Welcome Page)
