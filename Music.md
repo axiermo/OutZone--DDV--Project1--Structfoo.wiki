@@ -16,5 +16,6 @@ He started writing songs on acoustic guitar in the Yojouhan style when he was at
 In terms of using new sound hardware Toaplan was always one step behind other companies. There were times when they were going for a rock band sound but couldn’t achieve it. But when they asked for sound quality improvements, the company felt that such things didn’t matter.
 <p align="justify">
 Out Zone and all their other releases were played on arcade centers. That’s the reason why there are many ‘sharp’ sounds in their music. That was completely intentional, if they didn’t do that the music wouldn’t be heard above the noise in a game center.
-
+<p align="justify">
+In the following link there are all the soundtracks and SFX of Out Zone: [sound](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/tree/master/Audio)
 [Go back to home page](Home)
