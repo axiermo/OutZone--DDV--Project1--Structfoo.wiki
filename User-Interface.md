@@ -7,4 +7,4 @@ The center part shows the total score achieved for the two players (or one if yo
 
 Ara penjare les fotos nens, no us alarmeu.
 
-[Go back to home page](Home)
+[Go back to home page](Welcome Page)
