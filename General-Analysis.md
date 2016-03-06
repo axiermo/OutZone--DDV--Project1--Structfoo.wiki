@@ -52,7 +52,7 @@ As for the screen display, Out Zone used rasterized graphics placed in a 240x320
  
    ### fps, etc.
 
-­##History of the game
+## History of the game
 <p align="justify">
 Out Zone was created by Toaplan a company that had been publishing games since 1984, they published the game with Romstar. One of the most recognised person who took part in the development of the game was Tatsuya Uemura, the composer of the music for the game. The soudntrack is one of the best parts of Out Zone, as it was made on purpouse to maintain unstressed despite of all the action that was happening in the game just in front of them. 
 The game was released worldwide in 1990's August, two years later a sequel for the game was released, it was named  Fixeight.
