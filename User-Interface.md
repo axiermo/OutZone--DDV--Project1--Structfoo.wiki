@@ -27,6 +27,10 @@ The center part shows the total score achieved for the two players (or one if yo
 
  ![totalscore](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/UI%20fotos/top.PNG).
 
-
+When  we finsih the game another cinematic will appear,  in this one we are told that cyborgs killed the aliens and saved the world. 
+<p align="center">
+![gz](http://i.imgur.com/ZFfbeYv.jpg)
+![japanese text](http://i.imgur.com/0XAoK9f.jpg)
+Appart from the classical "congratulions, you beat the game", you will see another message telling you that you can play again, this time difficulty will be increased thought.
 
 [Go back to home page](Welcome Page)
