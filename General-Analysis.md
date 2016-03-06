@@ -61,6 +61,6 @@ Out Zone was created by Toaplan a company that had been publishing games since 1
 The game was released worldwide in 1990's August, two years later a sequel for the game was released, it was named  Fixeight.
 <p align="justify">
 Out Zone arcade machines consisted on: 
-* 2 joystics, each had 8 different directions and 4 buttons. It included two as the game had also a multiplayer version.
+* 2 joystics, each had 8 different directions and 4 buttons. It included two, because was the limit of persons playing at the same time.
 * A vertical monitor of standard resolution in color.
 * The Out Zone circuit board in where the game was included.
