@@ -18,8 +18,8 @@ The score is represented with:
 All these information is given in the top part while in the bottom we have the number of bombs available:
 
  ![bombs](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/UI%20fotos/bombs.PNG). 
-<p align="justify">
 
+<p align="justify">
 The right part is for the second player and it follows the same pattern: information in the top and bombs in the bottom.
 
 <p align="justify">
