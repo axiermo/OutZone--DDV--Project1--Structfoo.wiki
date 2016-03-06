@@ -39,4 +39,5 @@ When  we finsih the game another cinematic will appear,  in this one we are told
 Appart from the classical "congratulions, you beat the game", you will see another message telling you that you can play again, this time difficulty will be increased thought.
 <p align="center">
 ![japanese text](http://i.imgur.com/0XAoK9f.jpg)
+
 [Go back to home page](Home)
