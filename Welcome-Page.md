@@ -15,15 +15,15 @@
 [Marc de Pedro Gràcia](https://github.com/marcdp1997) : QA
 ## Index
 
-1. [General Analysis](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/General-Analysis)
+* [General Analysis](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/General-Analysis)
 
-2. [Sinopsis](Sinopsis)
+* [Sinopsis](Sinopsis)
 
-3.[Level Analysis](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/Level-analysis)
+* [Level Analysis](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/Level-analysis)
 
-4.[Gameplay](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/Gameplay)
+* [Gameplay](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/Gameplay)
 
-5.[Enemies](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/Enemies)
+* [Enemies](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/Enemies)
 
 
 
