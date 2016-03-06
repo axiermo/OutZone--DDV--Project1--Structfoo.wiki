@@ -23,6 +23,17 @@
 * Difficulty:
 
 * Enemies:
+ * White Rugby shooters x21
+ * Red Rugby Commander x6
+ * Green Rugby shooter x51
+ * Mobile Suit x5
+ * Heavy Suit x12
+ * Moving turret x6
+ * Static turret x5
+ * Fly x23
+ * Fly commander x1
+ * Tank x6
+ * Heavy tank x6
 
 * Items:
 
