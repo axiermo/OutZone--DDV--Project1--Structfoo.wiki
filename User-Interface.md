@@ -9,6 +9,7 @@ The left side is for the main player, or player 1, and contains number of lives,
 The score is represented with:
 
  ![score](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/UI%20fotos/player%201.PNG)
+
  The energy of each player is shown as:
 
 ![energy](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/UI%20fotos/energy.PNG). 
