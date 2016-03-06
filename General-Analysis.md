@@ -65,4 +65,4 @@ Out Zone arcade machines consisted on:
 * A vertical monitor of standard resolution in color.
 * The Out Zone circuit board in where the game was included.
 
-[Go back to home page](Home)
+[Go back to home page](Welcome Page)
