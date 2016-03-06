@@ -57,4 +57,4 @@
  * When live goes down to 11 smoke will rise on the bottom right valve
  * When live goes down to 6 smoke will rise on the bottom left valve
 
-[Go back to home page](Home)
+[Go back to home page](Welcome Page)
