@@ -17,9 +17,13 @@ All these information is given in the top part while in the bottom we have the n
 
  ![bombs](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/UI%20fotos/bombs.PNG). 
 <p align="justify">
+
 The right part is for the second player and it follows the same pattern: information in the top and bombs in the bottom.
+
 <p align="justify">
-The center part shows the total score achieved for the two players (or one if you are playing alone) during the game ![totalscore](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/UI%20fotos/top.PNG).
+The center part shows the total score achieved for the two players (or one if you are playing alone) during the game like this:
+
+ ![totalscore](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/UI%20fotos/top.PNG).
 
 
 
