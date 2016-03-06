@@ -1,5 +1,3 @@
-# General Analysis
-
 ## Genre
 <p align="justify">
 To explain the Outzone genre we have to introduce first some general genres. Some of those combined made the vertical-scrolling run and gun games, which is Out Zone's genre.
