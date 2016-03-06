@@ -1,21 +1,53 @@
+## Mobs
+
 ### White Rugby Shooter
-* Live: 1
+* Lives: 1
 * Behavior: 
 * Extras:
 
 ### Blue Rugby Shooter
-* Live: 1
+* Lives: 1
 * Behavior: Move forward
 * Extras:
 
-### Red Rugby Shooter
-* Live: 1
+### Red Rugby Commander
+* Lives: 1
 * Behavior: Move forward
 * Extras:
 
 ### Moving turret
-* Live: 2
+* Lives: 2
 * Behavior:
 * Extras:
+
+### Canon Tower
+* Lives: 10
+* Behavior: Shoot towards one direction
+* Extras:
+
+### Static turret
+* Lives: 4
+* Behavior: Shoots in a fan pattern
+* Extras:
+
+## Bosses
+
+### Mazurka
+* Lives: 51
+* Behavior: Move forward and backwards while shooting
+* Extras:
+ * When its live goes down to 18 smoke appears on its top left valve.
+ * The first movement is always done by the two tanks on the right and then the two on the left.
+ * The pattern is always moving oposing its previous movement. If previous movement was moving to the top then it will move to the bottom
+ * Only the two tanks from the borders will try to ram the player.
+
+### Shudder
+* Lives: 36
+* Behavior: Move forward and backwards while shooting
+* Extras:
+ * When live goes down to 21 smoke will rise on the top right valve
+ * When live goes down to 16 smoke will rise on the top left valve
+ * When live goes down to 11 smoke will rise on the bottom right valve
+ * When live goes down to 6 smoke will rise on the bottom left valve
 
 [Go back to home page](Home)
