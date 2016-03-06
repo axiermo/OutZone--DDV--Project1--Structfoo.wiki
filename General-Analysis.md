@@ -3,6 +3,7 @@
 ## Genre
 <p align="justify">
 To explain the Outzone genre we have to introduce first some general genres. Some of those combined made the vertical-scrolling run and gun games, which is Out Zone's genre.
+<p align="center">
 ![Out Zone gameplay ](http://g0.gstatic.com/android/market/com.alioth.OutZone/ss-480-4-0)
 <p align="justify">
 Vertical-scrolling is a videogame genre   based on a movement of the scenario, generally from the bottom to the top, of a big map. You are only able to see a portion of the map itself, and to get to the final part of the map you  move to vertically to top in order to get there.
@@ -20,22 +21,24 @@ Now we will see a set of games that have common characteristics with Out Zone
 <p align="justify">
 * Thunder assault
  It's very similar to Out Zone but the main characters are spaceships instead of a cyborgs.
-<p align="justify">
+<p align="center">
 ![](http://img4.androidgamesroom.com/images/azyxdq/16/892323532151_3.gif)
 <p align="justify">
 * Raiden X
 Similarly to  thunder assault has also a spaceship thematic. However, this time the graphics are more cartoonish than our game and Thunder Assault.
+<p align="center">
 ![](https://gameboots.files.wordpress.com/2010/11/raiden-x-vulcan.jpg)
 <p align="justify">
 * Castle Shikigami 2
 It is a very colorful shoot'em up which main characters are based in anime. Our main characters have magic habilities that they will use to try to save Tokyo.
+<p align="center">
 ![](http://www.the-nextlevel.com/media/ps2/shikigami2/shikigami22.jpg)
 
 
 ##Market Positioning
 <p align="justify">
 When Out Zone was released (1990) many other similar games were already on the market. Vertical-scrolling shoot'em up games  like "Dogs of War"  or "Amnias", or run&gun games with an airplanes thematic  like "Air Supply", "Air Ace II" or the famous "1943 The Battle of Midway" made by Capcom on 1989 were the main compentence of Out Zone. So, the reason why Out zone was one of the references among all the shoot'em up games is the combination of very dynamic mechanics combined with a good soundtrack and a simple but appealing story behind the game, that wasn't related with the USA army and fighting the bad guys, unlike most of the other already mentioned games and others.
-
+<p align="center">
 ![1943: The Battle of Midway](http://www.hardcoregaming101.net/19XX/02%201943/1943%2019.png)
 
 
