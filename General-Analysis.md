@@ -60,3 +60,4 @@ The game was released worldwide in 1990's August, two years later a sequel for t
 Out Zone arcade machines consisted on: 
 * 2 joystics, each had 8 different directions and 4 buttons. It included two as the game had also a multiplayer version.
 * A vertical monitor of standard resolution in color.
+* The Out Zone circuit board in where the game was included.
