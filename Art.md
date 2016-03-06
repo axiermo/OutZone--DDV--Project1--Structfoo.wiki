@@ -86,25 +86,26 @@ Special super ball item //
 // Super ball will give you the weapon Super Ball. The weapon that destroys every single enemy.
 
 ### Easter eggs
+The game included some easter eggs. Easter eggs are funny things, often references to other games by the same developer, made by the team which are hidden unless the player meets some special requirements, which usually are things that would be out of the expected gameplay of the average person.
 
-Pipiru the potatoid // 
+**Pipiru the potatoid** // 
 ![Pipiru the potatoid](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/pipiru.gif)
-
+<p align="center">
 ![Pipiru image](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/pipiru%20image.gif)
 
-Squadron Flying Shark //
+**Squadron Flying Shark** //
 ![Flying shark](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/Flying%20shark.gif)
-
+<p align="center">
 ![Flying shark squadron](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/flying%20shark%20squadron.gif)
 
-Zero wing //
+**Zero wing** //
 ![zero wing](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/zero%20wing.gif)
-
+<p align="center">
 ![Zero wing image](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/zerowing%20image.gif)
 
-Truxton //
+**Truxton** //
 ![Truxton](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/truxton.gif)
-
+<p align="center">
 ![Truxton image](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/blob/master/Images%20%26%20sprites/truxton%20image.gif)
 
 ____
