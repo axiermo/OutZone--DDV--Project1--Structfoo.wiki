@@ -35,6 +35,7 @@ It is a very colorful shoot'em up which main characters are based in anime. Our 
 ##Market Positioning
 <p align="justify">
 When Out Zone was released (1990) many other similar games were already on the market. Vertical-scrolling shoot'em up games  like "Dogs of War"  or "Amnias", or run&gun games with an airplanes thematic  like "Air Supply", "Air Ace II" or the famous "1943 The Battle of Midway" made by Capcom on 1989 were the main compentence of Out Zone. So, the reason why Out zone was one of the references among all the shoot'em up games is the combination of very dynamic mechanics combined with a good soundtrack and a simple but appealing story behind the game, that wasn't related with the USA army and fighting the bad guys, unlike most of the other already mentioned games and others.
+
 ![1943: The Battle of Midway](http://www.hardcoregaming101.net/19XX/02%201943/1943%2019.png)
 
 
