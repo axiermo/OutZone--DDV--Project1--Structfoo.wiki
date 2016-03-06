@@ -32,7 +32,9 @@ The center part shows the total score achieved for the two players (or one if yo
 When  we finsih the game another cinematic will appear,  in this one we are told that cyborgs killed the aliens and saved the world. 
 <p align="center">
 ![gz](http://i.imgur.com/ZFfbeYv.jpg)
-![japanese text](http://i.imgur.com/0XAoK9f.jpg)
-Appart from the classical "congratulions, you beat the game", you will see another message telling you that you can play again, this time difficulty will be increased thought.
 
+<p align="justify">
+Appart from the classical "congratulions, you beat the game", you will see another message telling you that you can play again, this time difficulty will be increased thought.
+<p align="center">
+![japanese text](http://i.imgur.com/0XAoK9f.jpg)
 [Go back to home page](Welcome Page)
