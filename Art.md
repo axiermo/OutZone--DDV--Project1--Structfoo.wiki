@@ -110,10 +110,11 @@ Truxton //
 ____
 ##  Level art
 ____
+<p align="justify">
 The entire game is made by pixel art from characters to the level maps. The level maps always bigger than the previous one and this was a very big effort. Designing the seven levels and creating them was a really tough job.
-
+<p align="justify">
 The first level is when the super cyborg soldier lands on the alien planet from the spaceship. This planet does look similar to the Earth but what is really different are the big technological structures that are there. At the end of the stage there is the entrance to the alien fortress, which is protected by a big wall.
-
+<p align="justify">
 The second stage is already set inside the enemy fortress. We could say that this stage is the militia force that stands outside the buildings. We can see in the map some little buildings that remind us of the typical militar buildings of a settlement in a war.
 
 First stage
