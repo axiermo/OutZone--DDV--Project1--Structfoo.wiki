@@ -1,7 +1,7 @@
 ## Level 1:
 
 * Difficulty: Moderate
-* Enemies:
+* [Enemies](enemies):
  * White alien shooters x77~80
  * Blue alien shooters x29
  * Red alien commander x6
@@ -27,7 +27,7 @@
 
 * Difficulty:
 
-* Enemies:
+* [Enemies](enemies):
  * White alien shooters x21
  * Red alien Commander x6
  * Green alien shooter x51
