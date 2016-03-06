@@ -11,5 +11,5 @@ To get to the next level you "simply" have to kill the boss that is waiting for 
 <p align="justify">
 In addition to defeating the enemyy we have another goal... achieveing the highscore! We shouldn't forget that Out Zone is an arcade game so we after all want that the highscore that is displaced in the screen belongs to us. Out Zone has a good way to encourage the players to keep surviving instead of trying to kill everyone, as after you beat the game you will start once again from the begining. This second time the game will be harder, but the difficulty is not increased after the second loop anymore.
 
-[Go back to home page](Home)
+[Go back to home page](Welcome Page)
 </p">
