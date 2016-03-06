@@ -17,11 +17,11 @@ Outzone is a vertical-scrolling run & gun game.This type of games are very simil
 
 ##Similar Games
 <p align="justify">
-Now we will see a set of games that have common characteristics with Out Zone
+Now we will see a set of games that have some common characteristics with Out Zone even if these games were not the top games of the market since then, those games are going to be mentioned later.
 <p align="justify">
 * **Thunder assault**
 <p align="justify">
- It's very similar to Out Zone but the main characters are spaceships instead of a cyborgs.
+ It's very similar to Out Zone but the main characters are spaceships instead of cyborgs.
 <p align="center">
 ![](http://img4.androidgamesroom.com/images/azyxdq/16/892323532151_3.gif)
 <p align="justify">
