@@ -1,3 +1,4 @@
+<p align="justify">
 Out Zone is a run & gun game. This makes the gameplay really fast and interactive, which makes the player focus only in the game. Our main goal is to defeat the aliens that have invaded the Earth in their own planet in order to save the Earth.
 
 In order to achieve our goal, we will have to keep going up killing, or evading, all the enemies that come across our path. To do that the cyborg who we take the rol of, has several weapons that he will find/get after defeating some especial enemies or destroying some crates.
@@ -10,3 +11,4 @@ To get to the next level you "simply" have to kill the boss that is waiting for 
 
 In addition to defeating the enemyy we have another goal... achieveing the highscore! We shouldn't forget that Out Zone is an arcade game so we after all want that the highscore that is displaced in the screen belongs to us. Out Zone has a good way to encourage the players to keep surviving instead of trying to kill everyone, as after you beat the game you will start once again from the begining. This second time the game will be harder, but the difficulty is not increased after the second loop anymore.
 
+</p">
