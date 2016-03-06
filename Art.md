@@ -12,7 +12,9 @@ ____
 ##  Sprites
 ____
 ### Final Bosses
-First stage boss //
+<p align="justify">
+First stage boss 
+<p align="center">
 ![First Boss](https://raw.githubusercontent.com/axiermo/OutZone--DDV--Project1--Structfoo/master/Images%20%26%20sprites/Boss1.gif)
 
 Second stage boss //
