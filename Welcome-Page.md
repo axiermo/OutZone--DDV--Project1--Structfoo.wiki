@@ -17,7 +17,7 @@
 
 1. [General Analysis](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/General-Analysis)
 
-2. narrative structure
+2. [Sinopsis](Sinopsis)
 
 3.[Level Analysis](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/Level-analysis)
 
