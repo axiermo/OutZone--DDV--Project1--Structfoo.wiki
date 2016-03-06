@@ -17,6 +17,6 @@ In terms of using new sound hardware Toaplan was always one step behind other co
 <p align="justify">
 Out Zone and all their other releases were played on arcade centers. That’s the reason why there are many ‘sharp’ sounds in their music. That was completely intentional, if they didn’t do that the music wouldn’t be heard above the noise in a game center.
 <p align="justify">
-In the following link there are all the soundtracks and SFX of Out Zone: [sound](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/tree/master/Audio)
+Click [here](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/tree/master/Audio) if you want to download all the soundtracks and SFX of Out Zone.
 
 [Go back to home page](Home)
