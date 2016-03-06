@@ -52,6 +52,7 @@
  * If you destroy 6 trees with the basic weapon within a small time a squad of planes will appear
 
 * Colision map
+<p align="center">
 ![colision map lvl 2](http://i.imgur.com/tdUSMfp.jpg)
 ## Level 3:
 
