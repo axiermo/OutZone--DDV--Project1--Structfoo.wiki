@@ -1,5 +1,6 @@
 <p align="justify">
 Out Zone background’s music was created by Tatsuya Uemura, developer of Toaplan. It’s hard to know why he composed this type of music for the game we’re going to program. It wasn’t since 2012, in an [interview by Tane Kiyoshi](http://shmuplations.com/toaplan-uemura1/), that the developer doesn’t explain all the questions that fans had about the music.
+
 ![Tatsuya Uemura](http://www.vgmpf.com/Wiki/images/thumb/0/03/Tatsuya_Uemura_-_1.jpg/250px-Tatsuya_Uemura_-_1.jpg) 
 <p align="justify">
 Although Uemura main job was programming, in Toaplan programmers had to do all the sound design as well. That was because the company didn’t really put much emphasis on sound design. They were working on older hardware than the competition and from a cost perspective sound was afterthought.
