@@ -1,11 +1,11 @@
 ____
 ##  Mood analysis
 ____
-The game Out Zone developed by Toaplan is a magnificent example of a Sci-Fi game. No one like Toaplan recreated this science-fiction ambientation so good that would make the game so addictive.
+The game Out Zone developed by Toaplan is a magnificent example of a Sci-Fi game. No one like Toaplan recreated this science-fiction ambientation so well, that would make the game so addictive.
 
-Out Zone is a game ambiented in the 21st century, where humanity is constantly battling against the aliens that come from space. So they sends a super soldier to try defeat the aliens. The game starts taking place in the space, a planet where the aliens have their base. The starship lands in a place outside the big fortress of the aliens. The outside look of the planet is very similar to the Earth. We see simple dirt that has nothing special or different colour from brown and also green grass. However, what differs from the Earth is the big technological structures which are in the map that look very advanced in technology with all the cables and strange structures. 
+Out Zone is a game settled in the 21st century, where humanity is constantly battling against  aliens that come from space. In order to defeat them they send a super cyborg soldier . The game starts taking place in the space, in a planet where the aliens have their base. The spaceship lands in a waste ground outside the big fortress of the aliens. The outside look of the waste ground is very similar to the Earth. We simply see dirt that has nothing special or different colour from brown and also some green grass. However, it differs from the Earth in for example with the big technological structures spread across the map that look as state-of-the-art technology with all those cables and strange structures. 
 
-Taking a look inside the alien fortress is all like a gigantic maze with a lot of different passages. There are so many factors that make this fortress look perfectly as an alien fortress. For example, the huge different vehicles, the structures that look very metallic, the paths that have a precipice and lava at the bottom and of course the huge amount of turrets there are along the levels and enemies. The gigantic bosses like the mechas or the huge tank is what makes this game feel like this isn't our world.
+The inside of the alien fortress itself looks like a gigantic maze in order to stop the potential enemies that dare to enter it. There are  many factors that make this fortress match with how we think an alien fortress would be. For example, all those huge different vehicles, the metallic looking structures, the paths that have a precipice and lava at the bottom and the huge amount of turrets spread during the levels and all the enemies. The gigantic bosses like the mechas or the huge tank is what makes this game feel like it doesn't take place in our world.
 
 ____
 ##  Sprites
@@ -102,11 +102,11 @@ Truxton //
 ____
 ##  Level art
 ____
-The entire game is made by pixel art going through characters to the level maps. The level maps are one bigger than the previous one and this was a very big effort. Designing the seven levels and creating them was a really tough effort.
+The entire game is made by pixel art from characters to the level maps. The level maps always bigger than the previous one and this was a very big effort. Designing the seven levels and creating them was a really tough job.
 
-The first level is when the super soldier lands on the alien planet from the starship. This planet does look similar to the Earth but what is really different is the big technological structures that there are. At the end of the stage there is the entrance to the alien fortress, which is protected by a big wall. 
+The first level is when the super cyborg soldier lands on the alien planet from the spaceship. This planet does look similar to the Earth but what is really different are the big technological structures that are there. At the end of the stage there is the entrance to the alien fortress, which is protected by a big wall.
 
-The second stage is already set inside the enemy fortress. We could say that this stage is the militia force that stands outside the buildings. We can see in the map some little buildings that look like the typical militar buildings of a camp base in a war.
+The second stage is already set inside the enemy fortress. We could say that this stage is the militia force that stands outside the buildings. We can see in the map some little buildings that remind us of the typical militar buildings of a settlement in a war.
 
 First stage
 
