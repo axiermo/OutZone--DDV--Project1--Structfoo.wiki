@@ -50,12 +50,11 @@ When Out Zone was released (1990) many other similar games were already on the m
 
 <p align="justify">
 Out zone was launched for arcade machines with, a Motorola 68000 CPU of 32bits running at 10 MHz. It also had a Yamaha YM3812 sound chip also known as the Operator Type-L 2, a very famous sound chip since IBM started using it at 1985 in their PCs. The machine had mono audio, that meant that it had only one channel for the sound.
-As for the screen display, Out Zone used rasterized graphics placed in a 240x320(vertical) bitmap. That bitmap was filled also with the sprites pixel by pixel, taken from  a 2048 colors pallete. 
+As for the screen display that run at 50 fps, Out Zone used rasterized graphics placed in a 240x320(vertical) bitmap. That bitmap was filled also with the sprites pixel by pixel, taken from  a 2048 colors pallete. 
 
- 
-   ### fps, etc.
 
 ## History of the game
+
 <p align="justify">
 Out Zone was created by Toaplan a company that had been publishing games since 1984, they published the game with Romstar. One of the most recognised person who took part in the development of the game was Tatsuya Uemura, the composer of the music for the game. The soudntrack is one of the best parts of Out Zone, as it was made on purpouse to maintain unstressed despite of all the action that was happening in the game just in front of them. 
 The game was released worldwide in 1990's August, two years later a sequel for the game was released, it was named  Fixeight.
