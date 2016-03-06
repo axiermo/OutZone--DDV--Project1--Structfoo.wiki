@@ -1,7 +1,7 @@
 <p align="justify">
 Out Zone is a run & gun game. This makes the gameplay really fast and interactive, which makes the player focus only in the game. Our main goal is to defeat the aliens that have invaded the Earth in their own planet in order to save the Earth.
 <p align="justify">
-In order to achieve our goal, we will have to keep going up killing, or evading, all the enemies that come across our path. To do that the cyborg who we take the rol of, has several weapons that he will find/get after defeating some especial enemies or destroying some crates.
+In order to achieve our goal, we will have to keep going up killing, or evading, all the enemies that come across our path. To do that, the cyborg who we take the rol of, has several weapons that he will find/get after defeating some especial enemies or destroying some crates.
 <p align="justify">
 But aliens are not the only thing between us and our purpouse. We will have to take into account, against us unluckily, that as we are cyborgs we have a maximum amount of energy, which will be decreasing all the time. So, in Out Zone they managed to place a timer ticking against us but managed to made it feel realistic and integrated in the game. Luckily, we will be able to refill that energy during the game as some power-ups that will refill or even increase our energy will be available during our game.
 <p align="justify">
