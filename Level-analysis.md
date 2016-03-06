@@ -19,7 +19,8 @@
  * Pipiru
  * If you have 30000+ points 5 white rugby shooters may appear at the end of the level
  * If you have 40000+ points 1 white rugby shooter and 1 red rugby commander may appear at the end of the level
-
+<p align="center">
+![collision map lvl 1](http://i.imgur.com/EmQNwp5.jpg)
 
 ## Level 2:
 
