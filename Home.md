@@ -27,3 +27,5 @@
 * [Music](Music)
 
 * [User Interface](User Interface)
+
+* [Art](Art)
