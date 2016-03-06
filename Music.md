@@ -17,4 +17,4 @@ In terms of using new sound hardware Toaplan was always one step behind other co
 <p align="justify">
 Out Zone and all their other releases were played on arcade centers. That’s the reason why there are many ‘sharp’ sounds in their music. That was completely intentional, if they didn’t do that the music wouldn’t be heard above the noise in a game center.
 
-[Go back to home page](Welcome Page)
+[Go back to home page](Home)
