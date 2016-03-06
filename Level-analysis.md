@@ -35,6 +35,7 @@
  * Static turret x5
  * Fly x23
  * Fly commander x1
+ * Light Tank x12
  * Tank x6
  * Heavy tank x6
 
@@ -43,6 +44,7 @@
  * C
  * E
  * SP -> Energy Extended
+ * SP -> Super Burner
 
 * Special Features:
  * If you destroy 6 trees with the basic weapon within a small time a squad of planes will appear
