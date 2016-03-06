@@ -1,11 +1,6 @@
 ## Mobs
 
-### White Rugby Shooter
-* Lives: 1
-* Behavior: 
-* Extras:
-
-### Blue Rugby Shooter
+### White / Blue / Green Rugby Shooter
 * Lives: 1
 * Behavior: Move forward
 * Extras:
@@ -29,6 +24,18 @@
 * Lives: 4
 * Behavior: Shoots in a fan pattern
 * Extras:
+
+### Truck
+* Lives: 20
+* Behavior: Deploys enemies
+* Extras:
+ * Although not damaging per se if hit by the truck the character will die.
+
+### Tank
+* Lives: 4
+* Behavior:
+* Extras:
+ * Launches missiles in a straight direction.
 
 ## Bosses
 
