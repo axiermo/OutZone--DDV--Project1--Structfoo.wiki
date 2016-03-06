@@ -19,17 +19,20 @@ Outzone is a vertical-scrolling run & gun game.This type of games are very simil
 <p align="justify">
 Now we will see a set of games that have common characteristics with Out Zone
 <p align="justify">
-* Thunder assault
+* **Thunder assault**
+<p align="justify">
  It's very similar to Out Zone but the main characters are spaceships instead of a cyborgs.
 <p align="center">
 ![](http://img4.androidgamesroom.com/images/azyxdq/16/892323532151_3.gif)
 <p align="justify">
-* Raiden X
-Similarly to  thunder assault has also a spaceship thematic. However, this time the graphics are more cartoonish than our game and Thunder Assault.
+* **Raiden X**
+<p align="justify">
+Similarly to  Thunder Assault has also a spaceship thematic. However, this time the graphics are more cartoonish than our game and Thunder Assault.
 <p align="center">
 ![](https://gameboots.files.wordpress.com/2010/11/raiden-x-vulcan.jpg)
 <p align="justify">
-* Castle Shikigami 2
+* **Castle Shikigami 2**
+<p align="justify">
 It is a very colorful shoot'em up which main characters are based in anime. Our main characters have magic habilities that they will use to try to save Tokyo.
 <p align="center">
 ![](http://www.the-nextlevel.com/media/ps2/shikigami2/shikigami22.jpg)
