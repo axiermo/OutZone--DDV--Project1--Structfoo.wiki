@@ -86,6 +86,7 @@ Special super ball item //
 // Super ball will give you the weapon Super Ball. The weapon that destroys every single enemy.
 
 ### Easter eggs
+<p align="justify">
 The game included some easter eggs. Easter eggs are funny things, often references to other games by the same developer, made by the team which are hidden unless the player meets some special requirements, which usually are things that would be out of the expected gameplay of the average person.
 
 **Pipiru the potatoid** // 
