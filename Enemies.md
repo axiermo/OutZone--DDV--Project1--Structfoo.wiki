@@ -18,4 +18,4 @@
 * Behavior:
 * Extras:
 
-(Go back to home page) [Home]
+(Go back to home page)[Home]
