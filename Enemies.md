@@ -1,11 +1,11 @@
 ## Mobs
 
-### White / Blue / Green Rugby Shooter
+### White / Blue / Green alien Shooter
 * Lives: 1
 * Behavior: Move forward
 * Extras:
 
-### Red Rugby Commander
+### Red alien Commander
 * Lives: 1
 * Behavior: Move forward
 * Extras:
