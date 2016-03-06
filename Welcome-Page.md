@@ -13,6 +13,22 @@
 [Daniel García Ortega](https://github.com/viriato22) : Coder
 
 [Marc de Pedro Gràcia](https://github.com/marcdp1997) : QA
+## Index
+
+1. [General Analysis](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/General-Analysis)
+
+2. narrative structure
+
+3.[Level Analysis](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/Level-analysis)
+
+4.[Gameplay](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/Gameplay)
+
+5.[Enemies](https://github.com/axiermo/OutZone--DDV--Project1--Structfoo/wiki/Enemies)
+
+
+
+
+
 
 
 
