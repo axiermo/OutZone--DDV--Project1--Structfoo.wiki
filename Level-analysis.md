@@ -27,6 +27,7 @@
 * Items:
 
 * Special Features:
+ * If you destroy 6 trees with the basic weapon a squad of planes will appear
 
 ## Level 3:
 
