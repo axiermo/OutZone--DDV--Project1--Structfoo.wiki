@@ -11,6 +11,9 @@
  * Tank x8
 
 * Items:
+ * P
+ * C
+ * E
 
 * Special Features:
  * Pipiru
@@ -36,6 +39,10 @@
  * Heavy tank x6
 
 * Items:
+ * P
+ * C
+ * E
+ * SP -> Energy Extended
 
 * Special Features:
  * If you destroy 6 trees with the basic weapon within a small time a squad of planes will appear
