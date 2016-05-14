@@ -4,6 +4,7 @@
 * Lives: 1
 * Behavior: Move forward
 * Extras:
+* Score: 390
 
 ### Red alien Commander
 * Lives: 1
