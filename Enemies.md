@@ -3,12 +3,13 @@
 ### White / Blue / Green alien Shooter
 * Lives: 1
 * Behavior: Move forward
-* Extras:
 * Score: 390
+* Extras:
 
 ### Red alien Commander
 * Lives: 1
 * Behavior: Move forward
+* Score: 390
 * Extras:
 
 ### Moving turret
